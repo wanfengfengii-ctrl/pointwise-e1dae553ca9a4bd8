@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "verify": ["python3", "-B", "check_project.py"],
+  "demo": ["python3", "-B", "-m", "unittest", "-v", "tests.test_prepare.PreparationTests.test_open_with_confirmed_frames", "tests.test_guide.GuideTests.test_frozen_text_after_catalog_change", "tests.test_closeout.CloseoutTests.test_report_reopen"]
+}
